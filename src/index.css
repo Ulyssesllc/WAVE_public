@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  --font-display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  --font-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+  --color-root: var(--color-root-val);
+  --color-app: var(--color-app-val);
+  --color-surface1: var(--color-surface1-val);
+  --color-surface2: var(--color-surface2-val);
+  --color-surface3: var(--color-surface3-val);
+  --color-surface4: var(--color-surface4-val);
+  --color-surface5: var(--color-surface5-val);
+  --color-surface6: var(--color-surface6-val);
+  --color-surface7: var(--color-surface7-val);
+  --color-surface8: var(--color-surface8-val);
+  --color-content1: var(--color-content1-val);
+  --color-content2: var(--color-content2-val);
+}
+
+:root {
+  --color-root-val: #f4f4f5;
+  --color-app-val: #e4e4e7;
+  --color-surface1-val: #ffffff;
+  --color-surface2-val: #fafafa;
+  --color-surface3-val: #f8f8f8;
+  --color-surface4-val: #f4f4f5;
+  --color-surface5-val: #f0f0f1;
+  --color-surface6-val: #e4e4e7;
+  --color-surface7-val: #d4d4d8;
+  --color-surface8-val: #a1a1aa;
+  
+  --color-content1-val: #27272a;
+  --color-content2-val: #09090b;
+}
+
+.dark {
+  --color-root-val: #0a0a0b;
+  --color-app-val: #0d0d0f;
+  --color-surface1-val: #121214;
+  --color-surface2-val: #161618;
+  --color-surface3-val: #1a1a1c;
+  --color-surface4-val: #1c1c1f;
+  --color-surface5-val: #202024;
+  --color-surface6-val: #2a2a2e;
+  --color-surface7-val: #2c2c2f;
+  --color-surface8-val: #353538;
+  
+  --color-content1-val: #e4e4e7;
+  --color-content2-val: #ffffff;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-root text-content1 antialiased selection:bg-indigo-500/30 transition-colors;
+}
+
+/* Custom Scrollbar for Chat */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-content2/10 rounded-full hover:bg-content2/20 transition-colors;
+}

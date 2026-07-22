@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment and secret files
+.env
+.env.*
+*.local
+*.local.json
+*.secret
+*.secrets
+*.credentials
+*.vault
+*.pem
+*.crt
+*.der
+*.key
+*.p12
+*.pfx
+*.jks
+*.cer
+.ssh/
+.npmrc
+.envrc
+secrets/
+credentials/
+service-account*.json
+*service-account*.json
+*_service_account*.json
+*secret*.json
+
+# Firebase / app-specific sensitive config
+firebase-applet-config.json
+firebase-blueprint.json
+firestore.rules

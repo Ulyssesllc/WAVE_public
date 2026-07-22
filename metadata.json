@@ -1,0 +1,9 @@
+{
+  "name": "Wave Messenger",
+  "description": "A cross-platform real-time messaging application with email authentication, chat, and voice/video calling capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

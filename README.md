@@ -129,4 +129,4 @@ This project is part of the Ulysses LLC initiative.
 ## Project Status
 
 WAVE is actively in development. We're continuously adding features and improvements.
-# WAVE
+

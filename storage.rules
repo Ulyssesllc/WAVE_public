@@ -1,0 +1,23 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /users/{userId}/avatar {
+      // Allow read to everyone (since avatars are public or controlled by UI)
+      allow read: if true;
+      // Allow write if the user is authenticated and matches the userId
+      // Limit file size to 5MB, content type must be image
+      allow write: if request.auth != null && 
+                   request.auth.uid == userId &&
+                   request.resource.size < 5 * 1024 * 1024 &&
+                   request.resource.contentType.matches('image/.*');
+    }
+    
+    match /chats/{chatId}/{messageId} {
+      // Allow read/write for chat media (you'd ideally check participants via firestore here, 
+      // but without custom claims you might just require auth for simplicity, or just read)
+      allow read: if request.auth != null;
+      allow write: if request.auth != null && 
+                   request.resource.size < 20 * 1024 * 1024;
+    }
+  }
+}

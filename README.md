@@ -124,7 +124,8 @@ For issues, questions, or suggestions, please create an issue in the GitLab repo
 
 ## License
 
-This project is part of the Ulysses LLC initiative.
+This project is licensed under the Creative Commons Attribution-ShareAlike 2.0 Generic license.
+See [LICENSE](LICENSE) for the license notice and legal-code link.
 
 ## Project Status
 
